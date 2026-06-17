@@ -1,0 +1,1 @@
+REVOKE EXECUTE ON FUNCTION public.can_manage_event_chapter(uuid, uuid) FROM PUBLIC, anon;
